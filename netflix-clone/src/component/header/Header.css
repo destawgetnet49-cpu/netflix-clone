@@ -1,0 +1,186 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  font-family: "Roboto", sans-serif;
+}
+
+.header-outer-container {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  background: rgba(20, 20, 20, 0.75);
+  backdrop-filter: blur(8px);
+}
+
+.header-container {
+  max-width: 1400px;
+  height: 68px;
+  margin: auto;
+  padding: 0 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Left Section */
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.header-left ul {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+}
+
+.header-left img {
+  width: 110px;
+  cursor: pointer;
+}
+
+.header-left li {
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.header-left li:hover {
+  color: #b3b3b3;
+}
+
+/* Right Section */
+
+.header-right ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.header-right li {
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.header-right li:hover {
+  color: #b3b3b3;
+}
+
+.header-right svg {
+  font-size: 28px;
+}
+
+/* =======================
+   Tablet
+======================= */
+
+@media (max-width: 992px) {
+
+  .header-container {
+    padding: 0 20px;
+  }
+
+  .header-left ul {
+    gap: 15px;
+  }
+
+  .header-left img {
+    width: 90px;
+  }
+
+  .header-left li {
+    font-size: 13px;
+  }
+
+  .header-right svg {
+    font-size: 24px;
+  }
+
+}
+
+/* =======================
+   Mobile
+======================= */
+
+@media (max-width: 768px) {
+
+  .header-container {
+    height: 60px;
+    padding: 0 15px;
+  }
+
+  .header-left img {
+    width: 80px;
+  }
+
+  /* Hide some menu items */
+
+  .header-left li:nth-child(n + 5) {
+    display: none;
+  }
+
+  .header-left ul {
+    gap: 12px;
+  }
+
+  .header-left li {
+    font-size: 13px;
+  }
+
+  .header-right ul {
+    gap: 12px;
+  }
+
+  .header-right svg {
+    font-size: 22px;
+  }
+
+}
+
+/* =======================
+   Small Phones
+======================= */
+
+@media (max-width: 480px) {
+
+  .header-container {
+    padding: 0 10px;
+  }
+
+  /* Keep only Home */
+
+  .header-left li:nth-child(n + 3) {
+    display: none;
+  }
+
+  .header-left img {
+    width: 72px;
+  }
+
+  .header-right ul {
+    gap: 8px;
+  }
+
+  .header-right svg {
+    font-size: 20px;
+  }
+
+}
