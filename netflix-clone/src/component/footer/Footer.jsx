@@ -42,7 +42,7 @@ function Footer() {
           <p>Service Code</p>
         </div>
         <div className="copy-write">
-          <p>© 1997-2023 Netflix, Inc.</p>
+          <p>© 1997-2026 Netflix, Inc.</p>
         </div>
       </div>
       

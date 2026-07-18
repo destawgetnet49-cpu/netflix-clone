@@ -1,0 +1,120 @@
+.row {
+  margin: 30px 0;
+  padding-left: 25px;
+  color: #fff;
+}
+
+.row h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+/* ===========================
+   MOVIE POSTERS
+=========================== */
+
+.row_posters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 0 20px;
+  scroll-behavior: smooth;
+ 
+}
+
+.row_posters::-webkit-scrollbar {
+  display: none;
+}
+
+/* ===========================
+   SMALL POSTERS
+=========================== */
+
+.row__poster {
+  width: 100%;
+  max-width: 320px;
+  max-height: 225px;
+  object-fit: cover;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+  margin-bottom: 0px;
+}
+
+.row__poster:hover {
+  transform: scale(1.08);
+}
+
+/* ===========================
+   LARGE POSTERS
+=========================== */
+
+.row__posterLarge {
+  max-height: 250px;
+}
+
+.row__posterLarge:hover {
+  transform: scale(1.12);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 992px) {
+  .row {
+    padding-left: 15px;
+  }
+
+  .row h2 {
+    font-size: 1.2rem;
+  }
+
+  .row__poster {
+    max-height: 110px;
+  }
+
+  .row__posterLarge {
+    max-height: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .row {
+    padding-left: 10px;
+  }
+
+  .row h2 {
+    font-size: 1.1rem;
+  }
+
+  .row__poster {
+    max-height: 90px;
+  }
+
+  .row__posterLarge {
+    max-height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .row {
+    padding-left: 8px;
+  }
+
+  .row h2 {
+    font-size: 1rem;
+  }
+
+  .row__poster {
+    max-height: 80px;
+  }
+
+  .row__posterLarge {
+    max-height: 120px;
+  }
+}
