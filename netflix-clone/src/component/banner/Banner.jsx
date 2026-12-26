@@ -1,6 +1,6 @@
 import React from 'react'
 import { useState, useEffect } from "react";
-import axios from "../../utils/axios";
+import axios from "../utils/axios";
 import requests from "../../utils/Requests";
 import "./Banner.css";
 
