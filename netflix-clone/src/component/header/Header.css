@@ -52,7 +52,7 @@ font-family: 'Times New Roman', Times, serif;
 }
 
 .header-left li {
-  color: #fff;
+  color: goldenrod;
   font-size: 14px;
   cursor: pointer;
   transition: 0.3s;
@@ -60,7 +60,7 @@ font-family: 'Times New Roman', Times, serif;
 }
 
 .header-left li:hover {
-  color: #b3b3b3;
+  color: dodgerblue;
 }
 
 /* Right Section */

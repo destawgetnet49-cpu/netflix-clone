@@ -22,16 +22,16 @@ import netflixLogo from "../../assets/images/netflix-logo.svg";
                        <li>MyList</li>
                        <li>Browse by Languages</li>
                  </ul>
-         </div>
+             </div>
           
-          <div className="header-right">
+               <div className="header-right">
                  <ul>
                        <li><SearchIcon /></li>
                       <li><NotificationsNoneIcon /></li>
                       <li><AccountBoxIcon /></li>
                       <li> <ArrowDropDownIcon /></li> 
                   </ul> 
-          </div>
+               </div>
               
           
           </div>
